@@ -34,7 +34,8 @@
     "SpreadableBlockMixin",
     "TeleportCommandMixin",
     "TNTMinecartMixin",
-    "WaterFreezeMixin"
+    "WaterFreezeMixin",
+    "PlayerDropMixin"
   ],
   "client": [
   ],
