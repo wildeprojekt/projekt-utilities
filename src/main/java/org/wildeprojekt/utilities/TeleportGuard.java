@@ -42,14 +42,14 @@ public final class TeleportGuard {
 
         String command = CURRENT_COMMAND.get();
         if (command != null && command.indexOf('@') >= 0) {
-            CommandMessages.send(source, "wildeprojekt.command.teleport.no_selectors");
+            CommandMessages.send(source, "wildeprojekt.utilities.teleport.no_selectors");
             return false;
         }
 
         Entity self = source.getEntity();
         for (Entity target : targets) {
             if (target != self) {
-                CommandMessages.send(source, "wildeprojekt.command.teleport.self_only");
+                CommandMessages.send(source, "wildeprojekt.utilities.teleport.self_only");
                 return false;
             }
         }
