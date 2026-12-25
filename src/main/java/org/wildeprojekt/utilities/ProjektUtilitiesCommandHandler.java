@@ -39,11 +39,11 @@ public class ProjektUtilitiesCommandHandler {
                         .executes(context -> {
                             ServerCommandSource source = context.getSource();
                             if (!InteractionGuard.reload()) {
-                                CommandMessages.send(source, "wildeprojekt.command.reload.failed");
+                                CommandMessages.send(source, "wildeprojekt.utilities.reload.failed");
                                 return 0;
                             }
                             RestrictedItemEnforcer.enforceAll(source.getServer());
-                            CommandMessages.send(source, "wildeprojekt.command.reload.success",
+                            CommandMessages.send(source, "wildeprojekt.utilities.reload.success",
                                     InteractionGuard.getBlacklistedBlockCount(),
                                     InteractionGuard.getBlacklistedItemCount(),
                                     InteractionGuard.getHardCodedGroupCount());
@@ -60,14 +60,14 @@ public class ProjektUtilitiesCommandHandler {
         }
         if (ProjektUtilities.waterSpreaders.contains(player)) {
             ProjektUtilities.waterSpreaders.remove(player);
-            CommandMessages.send(source, "wildeprojekt.command.waterspread.disabled");
+            CommandMessages.send(source, "wildeprojekt.utilities.waterspread.disabled");
         } else {
             if (!ProjektUtilities.hasCompleteWorldEditSelection(player)) {
-                CommandMessages.send(source, "wildeprojekt.command.waterspread.no_selection");
+                CommandMessages.send(source, "wildeprojekt.utilities.waterspread.no_selection");
                 return 0;
             }
             ProjektUtilities.waterSpreaders.add(player);
-            CommandMessages.send(source, "wildeprojekt.command.waterspread.enabled");
+            CommandMessages.send(source, "wildeprojekt.utilities.waterspread.enabled");
         }
         return 1;
     }
