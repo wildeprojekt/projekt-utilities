@@ -1,25 +1,27 @@
 {
   "schemaVersion": 1,
-  "id": "metatweaks",
+  "id": "wildeprojekt_utilities",
   "version": "${version}",
-  "name": "MetaTweaks",
-  "description": "Tweaks and utilities for ArdaCraft",
+  "name": "Projekt Utilities",
+  "description": "Tweaks and utilities for Wildeprojekt",
   "authors": [
-    "JayemCeekay"
+    "JayemCeekay",
+    "tapter",
+    "xone"
   ],
   "contact": {},
   "license": "MIT",
-  "icon": "assets/metatweaks.png",
+  "icon": "assets/logo.png",
   "environment": "server",
   "entrypoints": {
     "main": [
-      "com.wildeprojekt.metatweaks.MetaTweaks"
+      "org.wildeprojekt.utilities.ProjektUtilities"
     ]
   },
   "mixins": [
-    "metatweaks.mixins.json"
+    "utilities.mixins.json"
   ],
-  "accessWidener": "metatweaks.accesswidener",
+  "accessWidener": "utilities.accesswidener",
   "depends": {
     "fabricloader": ">=0.14.17",
     "fabric": "*",

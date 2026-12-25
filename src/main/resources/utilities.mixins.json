@@ -1,0 +1,43 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "org.wildeprojekt.utilities.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "AbstractBlockMixin",
+    "CarvedPumpkinBlockMixin",
+    "ChickenMixin",
+    "CommandManagerMixin",
+    "ConcretePowderBlockMixin",
+    "CreateFilteringBehaviourMixin",
+    "CropGrowthMixin",
+    "EggEntityMixin",
+    "EndCrystalMixin",
+    "EnderPearlEntityMixin",
+    "EntityBucketItemMixin",
+    "EntityPushMixin",
+    "FallingBlockMixin",
+    "FarmlandBlockMixin",
+    "FluidSpreadMixin",
+    "FrogSpawnMixin",
+    "GrassSpreadMixin",
+    "HeightMapMixin",
+    "ItemFrameEntityMixin",
+    "LeavesBlockMixin",
+    "LilyPadBlockMixin",
+    "LivingEntityMixin",
+    "MobEntityMixin",
+    "ProjectileEntityMixin",
+    "RespawnAnchorMixin",
+    "SaplingGrowthMixin",
+    "ServerPlayerEntityMixin",
+    "SpreadableBlockMixin",
+    "TeleportCommandMixin",
+    "TNTMinecartMixin",
+    "WaterFreezeMixin",
+    "PlayerDropMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

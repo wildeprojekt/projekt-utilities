@@ -1,0 +1,57 @@
+{
+  "blacklist": {
+    "blocks": [
+      "minecraft:dispenser",
+      "conquest:mesoamerican_dispenser",
+      "conquest:sandstone_dispenser",
+      "conquest:metal_dispenser",
+      "create:track_station",
+      "create:track",
+      "create:cart_assembler",
+      "create:deployer",
+      "create:mechanical_drill",
+      "create:mechanical_saw",
+      "create:mechanical_harvester",
+      "create:mechanical_plough",
+      "create:mechanical_press",
+      "create:mechanical_mixer",
+      "create:mechanical_roller",
+      "create:mechanical_arm",
+      "create:mechanical_crafter",
+      "create:portable_storage_interface",
+      "create:schematicannon",
+      "create:schematic_table",
+      "minecraft:jukebox",
+      "minecraft:end_portal_frame"
+    ],
+    "items": [
+      "create:schematic",
+      "create:empty_schematic",
+      "create:schematic_and_quill",
+      "create:handheld_worldshaper",
+      "create:wand_of_symmetry",
+      "create:potato_cannon",
+      "minecraft:tadpole_bucket",
+      "minecraft:cod_bucket",
+      "minecraft:tropical_fish_bucket",
+      "minecraft:salmon_bucket",
+      "minecraft:pufferfish_bucket",
+      "minecraft:axolotl_bucket",
+      "minecraft:ender_pearl",
+      "minecraft:snowball",
+      "minecraft:egg",
+      "paintbrush:tomato"
+    ]
+  },
+  "hard-coded": [
+    "boats",
+    "spawn_egg",
+    "bucket",
+    "minecart",
+    "trident",
+    "egg",
+    "milk_bucket",
+    "throwable_potion",
+    "flint_and_steel"
+  ]
+}

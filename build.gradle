@@ -34,7 +34,7 @@ repositories {
 }
 
 loom {
-    accessWidenerPath = file("src/main/resources/metatweaks.accesswidener")
+    accessWidenerPath = file("src/main/resources/utilities.accesswidener")
 }
 
 
